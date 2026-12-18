@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Самые красивые события Европы 2027: балы, скачки на льду, карнавалы и фестивали — подборка @anna.s.merci">
+<style>*,*::before,*::after{box-sizing:border-box}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}</style>
+<title>События Европы 2027</title>
+<meta name="claude:search" content="Подборка из 24 красивых событий Европы на 2027 год: балы, скачки, карнавалы, кинофестивали. Календарь по месяцам с номерами, карточки с датами, местом и ссылкой на официальный сайт. Белый фарфоровый стиль с кобальтом и молочным стеклом.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;1,400;1,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..24,300,0,0&display=block">
+<style>
+/* «Фарфор»: белый с кобальтом, как сервиз. Молочное стекло поверх размытого фото долины; чипы, карточки и иконки — по мотивам Material, на чистом CSS. */
+:root{
+  --porcelain:#FBFCFE; --glaze:#E3EAF5; --cobalt:#1F4FA3; --ink:#0F2A57; --cream:#FFF3CC;
+  --mute:#4A5E80; --rule:rgba(15,42,87,.10);
+  --glass:rgba(255,255,255,.62); --glass-strong:rgba(255,255,255,.82); --glass-edge:rgba(255,255,255,.9);
+  --shadow:0 1px 2px rgba(15,42,87,.06),0 8px 24px rgba(15,42,87,.08);
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  color-scheme:light;
+}
+body{background:var(--porcelain);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55;letter-spacing:-.01em}
+/* размытое фото под стеклом */
+body::before{content:"";position:fixed;inset:-80px;z-index:-2;background:url(bg.jpg) center/cover;filter:blur(48px) saturate(1.15);opacity:.55}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(251,252,254,.35),rgba(251,252,254,.75) 60%,rgba(227,234,245,.85))}
+.ms{font-family:"Material Symbols Rounded";font-weight:300;font-size:20px;line-height:1;display:inline-block;vertical-align:-4px;font-feature-settings:"liga";-webkit-font-smoothing:antialiased;white-space:nowrap;direction:ltr}
+.wrap{max-width:1180px;margin:0 auto;padding-block:20px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:20px}
+.glass{background:var(--glass);border:1px solid var(--glass-edge);border-radius:20px;box-shadow:var(--shadow);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4)}
+
+/* шапка: фото замка и стеклянная карточка с заголовком */
+/* фото отдельной полосой, карточка заходит только на дорогу внизу — замок виден целиком */
+.hero{display:grid}
+.hero img{display:block;width:100%;height:clamp(340px,42vw,500px);object-fit:cover;object-position:50% 40%;border-radius:28px;box-shadow:var(--shadow)}
+.hero .card{position:relative;margin:-84px 16px 0;padding:22px 22px 20px;display:grid;gap:10px;justify-items:start;max-width:620px}
+.lbl{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--cobalt)}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(40px,8vw,68px);line-height:.92;margin:0;color:var(--ink);text-transform:uppercase;text-wrap:balance}
+h1 em{display:block;text-transform:none;font-style:italic;font-weight:400;color:var(--cobalt)}
+.lead{color:var(--mute);max-width:52ch;margin:0}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;background:var(--cobalt);color:#fff;font-weight:500;font-size:15px;text-decoration:none;box-shadow:0 4px 14px rgba(31,79,163,.28);transition:background .15s}
+.btn:hover,.btn:focus-visible{background:var(--ink);outline:none}
+.btn:focus-visible{box-shadow:0 0 0 3px var(--cream),0 0 0 5px var(--cobalt)}
+.stats{display:flex;flex-wrap:wrap;gap:8px}
+.stat{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:var(--cream);color:var(--ink);font-size:13px;font-weight:500;font-variant-numeric:tabular-nums}
+
+/* чипы-фильтры: прилипают к верху при прокрутке */
+.chips{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:5;display:flex;gap:8px;overflow-x:auto;padding:8px;border-radius:999px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:1px solid rgba(31,79,163,.28);background:rgba(255,255,255,.7);color:var(--ink);font:500 14px var(--sans);cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.chip:hover{border-color:var(--cobalt)}
+.chip:focus-visible{outline:2px solid var(--cobalt);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.chip .n{font-variant-numeric:tabular-nums;opacity:.7}
+
+.grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:start}
+.map{position:sticky;top:calc(env(safe-area-inset-top,0px) + 78px);padding:14px;min-width:0}
+svg{width:100%;height:auto;display:block}
+.riv{fill:none;stroke:var(--cobalt);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.35}
+.riv.main{stroke-width:5;opacity:.85}
+.rl{fill:var(--cobalt);font:italic 400 36px var(--serif)} .rl.s{fill:var(--mute);font-size:24px}
+.town circle{fill:var(--mute)} .town text{fill:var(--mute);font:500 20px var(--sans);letter-spacing:.06em;text-transform:uppercase}
+.paris text{fill:var(--ink);font:500 26px var(--sans)} .paris .sm{fill:var(--mute);font-size:20px}
+.pin{cursor:pointer;outline:none;transition:opacity .2s}
+.pin circle{fill:#fff;stroke:var(--cobalt);stroke-width:2.5}
+.pin text{fill:var(--cobalt);font:600 19px var(--sans);text-anchor:middle;pointer-events:none;font-variant-numeric:tabular-nums}
+.pin.on circle,.pin:hover circle,.pin:focus-visible circle{fill:var(--cobalt)}
+.pin.on text,.pin:hover text,.pin:focus-visible text{fill:#fff}
+.pin.off{opacity:.15;pointer-events:none}
+
+section{display:grid;gap:12px}
+section+section{margin-top:12px}
+h2{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:500;font-style:italic;font-size:28px;margin:4px 0 0;color:var(--ink)}
+h2 .ms{font-size:26px;color:var(--cobalt);font-style:normal}
+.sub{font-size:13px;color:var(--mute);margin:-8px 0 2px}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;padding:16px;scroll-margin-top:90px;transition:border-color .2s,background .2s}
+li.on{background:var(--glass-strong);border-color:var(--cobalt)}
+.num{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--glaze);color:var(--cobalt);font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
+li.on .num{background:var(--cobalt);color:#fff}
+.b{min-width:0}
+.t{font-weight:600;font-size:16px;color:var(--ink)}
+.m{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mute);margin-top:2px}
+.m .ms{font-size:17px;color:var(--cobalt)}
+li p{margin:8px 0 0;max-width:60ch;color:#22375C}
+.lk{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.lk a{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;padding:7px 14px;border-radius:999px;border:1px solid rgba(31,79,163,.35);color:var(--cobalt);text-decoration:none;background:rgba(255,255,255,.6)}
+.lk a .ms{font-size:17px}
+.lk a:hover,.lk a:focus-visible{background:var(--cobalt);color:#fff;border-color:var(--cobalt);outline:none}
+[hidden]{display:none!important}
+/* календарь вместо карты */
+.cal-h{font:italic 500 22px var(--serif);color:var(--ink);margin:2px 4px 8px}
+.mo text.mn{fill:var(--ink);font:italic 400 26px var(--serif)}
+.mo text.em{fill:var(--mute);font:400 22px var(--sans);opacity:.5}
+.mo rect{fill:rgba(255,255,255,.55);stroke:rgba(31,79,163,.14)}
+.pin.reel circle{fill:var(--cream)}
+.tbc{font-size:12px;font-weight:500;color:var(--cobalt);background:var(--glaze);border-radius:999px;padding:1px 8px;margin-left:6px}
+.reelb{font-size:12px;font-weight:500;color:var(--ink);background:var(--cream);border-radius:999px;padding:1px 8px;margin-left:6px}
+.d{font-weight:600;color:var(--cobalt);font-size:14px;margin-top:6px;font-variant-numeric:tabular-nums}
+
+
+footer{margin-top:12px;padding:18px 20px;display:grid;gap:8px;font-size:13px;color:var(--mute)}
+footer b{color:var(--ink);font-weight:600}
+@media (max-width:820px){.grid{grid-template-columns:1fr}.map{position:static}}
+@media (max-width:600px){
+  .hero img{height:380px;border-radius:24px;object-position:50% 52%}
+  .hero .card{margin:-64px 10px 0;padding:18px}
+  .btn{width:100%;justify-content:center}
+  .map{padding:8px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <img src="hero.jpg" alt="Венский оперный бал: открытие" width="1300" height="682">
+  <div class="card glass">
+    <div class="lbl">@anna.s.merci · подборка для вас</div>
+    <h1>События <em>Европы 2027</em></h1>
+    <p class="lead">Балы, скачки на льду, опера под открытым небом и карнавалы: события, ради которых стоит спланировать поездку. Нажмите номер в календаре, и откроется событие.</p>
+    <div class="stats"><span class="stat"><span class="ms" aria-hidden="true">event</span>24 события</span><span class="stat"><span class="ms" aria-hidden="true">public</span>6 стран</span></div>
+  </div>
+</header>
+<nav class="chips glass" aria-label="Разделы"><button class="chip" type="button" data-g="all" aria-pressed="true">Все <span class="n">24</span></button><button class="chip" type="button" data-g="winter" aria-pressed="false"><span class="ms" aria-hidden="true">ac_unit</span>Зима <span class="n">10</span></button><button class="chip" type="button" data-g="summer" aria-pressed="false"><span class="ms" aria-hidden="true">wb_sunny</span>Весна и лето <span class="n">9</span></button><button class="chip" type="button" data-g="autumn" aria-pressed="false"><span class="ms" aria-hidden="true">eco</span>Осень <span class="n">5</span></button></nav>
+<div class="grid">
+  <div class="map glass"><div class="cal-h">Календарь 2027</div><svg viewBox="0 0 600 510" role="img" aria-label="Календарь событий 2027 по месяцам"><g class="mo"><rect x="6" y="6" width="138" height="158" rx="16"/><text class="mn" x="18" y="38">Январь</text><g class="pin" data-i="1" data-g="winter" tabindex="0" role="button" aria-label="1. Новогодний концерт Венской филармонии"><circle cx="30" cy="72" r="21"/><text x="30" y="79">1</text></g><g class="pin" data-i="2" data-g="winter" tabindex="0" role="button" aria-label="2. Hahnenkamm, гонки на Штрайфе"><circle cx="75" cy="72" r="21"/><text x="75" y="79">2</text></g><g class="pin reel" data-i="3" data-g="winter" tabindex="0" role="button" aria-label="3. Кубок мира по поло на снегу"><circle cx="120" cy="72" r="21"/><text x="120" y="79">3</text></g><g class="pin" data-i="4" data-g="winter" tabindex="0" role="button" aria-label="4. Венецианский карнавал"><circle cx="30" cy="118" r="21"/><text x="30" y="125">4</text></g><g class="pin" data-i="5" data-g="winter" tabindex="0" role="button" aria-label="5. Фестиваль воздушных шаров"><circle cx="75" cy="118" r="21"/><text x="75" y="125">5</text></g><g class="pin" data-i="6" data-g="winter" tabindex="0" role="button" aria-label="6. Sommets Musicaux de Gstaad"><circle cx="120" cy="118" r="21"/><text x="120" y="125">6</text></g></g>
+<g class="mo"><rect x="156" y="6" width="138" height="158" rx="16"/><text class="mn" x="168" y="38">Февраль</text><g class="pin reel" data-i="7" data-g="winter" tabindex="0" role="button" aria-label="7. Венский оперный бал"><circle cx="180" cy="72" r="21"/><text x="180" y="79">7</text></g><g class="pin reel" data-i="8" data-g="winter" tabindex="0" role="button" aria-label="8. Il Ballo del Doge"><circle cx="225" cy="72" r="21"/><text x="225" y="79">8</text></g><g class="pin reel" data-i="9" data-g="winter" tabindex="0" role="button" aria-label="9. White Turf"><circle cx="270" cy="72" r="21"/><text x="270" y="79">9</text></g><g class="pin" data-i="10" data-g="winter" tabindex="0" role="button" aria-label="10. Праздник лимонов"><circle cx="180" cy="118" r="21"/><text x="180" y="125">10</text></g></g>
+<g class="mo"><rect x="306" y="6" width="138" height="158" rx="16"/><text class="mn" x="318" y="38">Март</text><text class="em" x="318" y="80">—</text></g>
+<g class="mo"><rect x="456" y="6" width="138" height="158" rx="16"/><text class="mn" x="468" y="38">Апрель</text><text class="em" x="468" y="80">—</text></g>
+<g class="mo"><rect x="6" y="176" width="138" height="158" rx="16"/><text class="mn" x="18" y="208">Май</text><g class="pin" data-i="11" data-g="summer" tabindex="0" role="button" aria-label="11. Каннский кинофестиваль, 80-й"><circle cx="30" cy="242" r="21"/><text x="30" y="249">11</text></g><g class="pin" data-i="12" data-g="summer" tabindex="0" role="button" aria-label="12. Chelsea Flower Show"><circle cx="75" cy="242" r="21"/><text x="75" y="249">12</text></g></g>
+<g class="mo"><rect x="156" y="176" width="138" height="158" rx="16"/><text class="mn" x="168" y="208">Июнь</text><g class="pin" data-i="13" data-g="summer" tabindex="0" role="button" aria-label="13. Гран-при Монако"><circle cx="180" cy="242" r="21"/><text x="180" y="249">13</text></g><g class="pin" data-i="14" data-g="summer" tabindex="0" role="button" aria-label="14. Royal Ascot"><circle cx="225" cy="242" r="21"/><text x="225" y="249">14</text></g><g class="pin" data-i="15" data-g="summer" tabindex="0" role="button" aria-label="15. Опера в Арене ди Верона"><circle cx="270" cy="242" r="21"/><text x="270" y="249">15</text></g></g>
+<g class="mo"><rect x="306" y="176" width="138" height="158" rx="16"/><text class="mn" x="318" y="208">Июль</text><g class="pin" data-i="16" data-g="summer" tabindex="0" role="button" aria-label="16. Палио"><circle cx="330" cy="242" r="21"/><text x="330" y="249">16</text></g><g class="pin" data-i="17" data-g="summer" tabindex="0" role="button" aria-label="17. Кубок Америки по парусу"><circle cx="375" cy="242" r="21"/><text x="375" y="249">17</text></g><g class="pin" data-i="18" data-g="summer" tabindex="0" role="button" aria-label="18. Зальцбургский фестиваль"><circle cx="420" cy="242" r="21"/><text x="420" y="249">18</text></g></g>
+<g class="mo"><rect x="456" y="176" width="138" height="158" rx="16"/><text class="mn" x="468" y="208">Август</text><g class="pin" data-i="19" data-g="summer" tabindex="0" role="button" aria-label="19. St. Moritz Gourmet Festival"><circle cx="480" cy="242" r="21"/><text x="480" y="249">19</text></g></g>
+<g class="mo"><rect x="6" y="346" width="138" height="158" rx="16"/><text class="mn" x="18" y="378">Сентябрь</text><g class="pin" data-i="20" data-g="autumn" tabindex="0" role="button" aria-label="20. Венецианский кинофестиваль"><circle cx="30" cy="412" r="21"/><text x="30" y="419">20</text></g><g class="pin" data-i="21" data-g="autumn" tabindex="0" role="button" aria-label="21. Regata Storica"><circle cx="75" cy="412" r="21"/><text x="75" y="419">21</text></g><g class="pin" data-i="22" data-g="autumn" tabindex="0" role="button" aria-label="22. Monaco Yacht Show"><circle cx="120" cy="412" r="21"/><text x="120" y="419">22</text></g></g>
+<g class="mo"><rect x="156" y="346" width="138" height="158" rx="16"/><text class="mn" x="168" y="378">Октябрь</text><g class="pin" data-i="23" data-g="autumn" tabindex="0" role="button" aria-label="23. Prix de l'Arc de Triomphe"><circle cx="180" cy="412" r="21"/><text x="180" y="419">23</text></g></g>
+<g class="mo"><rect x="306" y="346" width="138" height="158" rx="16"/><text class="mn" x="318" y="378">Ноябрь</text><g class="pin" data-i="24" data-g="autumn" tabindex="0" role="button" aria-label="24. Le Bal des Débutantes"><circle cx="330" cy="412" r="21"/><text x="330" y="419">24</text></g></g>
+<g class="mo"><rect x="456" y="346" width="138" height="158" rx="16"/><text class="mn" x="468" y="378">Декабрь</text><text class="em" x="468" y="420">—</text></g></svg></div>
+  <div>
+<section data-g="winter"><h2><span class="ms" aria-hidden="true">ac_unit</span>Зима</h2><div class="sub">балы, снег и карнавал</div><ol><li id="c1" data-i="1" class="glass"><span class="num">1</span><div class="b"><div class="t">Новогодний концерт Венской филармонии</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Вена, Австрия</div><div class="d">1 января</div><p>Штраус и вальсы в Золотом зале Музикферайна, весь зал в цветах. Билеты распределяют по лотерее на сайте филармонии, а концерт показывают в прямом эфире по всему миру.</p><div class="lk"><a href="https://www.wienerphilharmoniker.at" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c2" data-i="2" class="glass"><span class="num">2</span><div class="b"><div class="t">Hahnenkamm, гонки на Штрайфе</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Кицбюэль, Австрия</div><div class="d">18–24 января</div><p>Самый знаменитый скоростной спуск в мире. Главная гонка в субботу 23 января, а всю неделю в городке вечеринки, шубы и альпийская атмосфера.</p><div class="lk"><a href="https://hahnenkamm.com" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c3" data-i="3" class="glass"><span class="num">3</span><div class="b"><div class="t">Кубок мира по поло на снегу<span class="reelb">из ролика</span></div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Санкт-Мориц, Швейцария</div><div class="d">22–24 января</div><p>Поло прямо на замёрзшем озере. Входной билет в общую зону от 30 CHF, в шатрах шампанское и гала-ужины.</p><div class="lk"><a href="https://www.snowpolo-stmoritz.com" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c4" data-i="4" class="glass"><span class="num">4</span><div class="b"><div class="t">Венецианский карнавал</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Венеция, Италия</div><div class="d">23 января – 9 февраля</div><p>Маски, костюмы и балы по всему городу. Самые красивые кадры получаются рано утром на Сан-Марко, пока нет толп.</p><div class="lk"><a href="https://www.carnevale.venezia.it" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c5" data-i="5" class="glass"><span class="num">5</span><div class="b"><div class="t">Фестиваль воздушных шаров</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Шато-д'Э, Швейцария</div><div class="d">23–31 января</div><p>Сотни разноцветных шаров над заснеженной долиной. Можно смотреть с земли, а можно полетать самой.</p><div class="lk"><a href="https://www.festivaldeballons.ch" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c6" data-i="6" class="glass"><span class="num">6</span><div class="b"><div class="t">Sommets Musicaux de Gstaad</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Гштаад, Швейцария</div><div class="d">29 января – 6 февраля</div><p>Классическая музыка в маленьких деревянных церквях Гштаада и Занена, а между концертами горы и снег.</p><div class="lk"><a href="https://www.sommetsmusicaux.ch" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c7" data-i="7" class="glass"><span class="num">7</span><div class="b"><div class="t">Венский оперный бал<span class="reelb">из ролика</span></div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Вена, Австрия</div><div class="d">4 февраля</div><p>Венская опера на одну ночь становится бальным залом. Строгий дресс-код: платье в пол и фрак. Входной билет без места от 435 €.</p><div class="lk"><a href="https://www.opernball.at" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c8" data-i="8" class="glass"><span class="num">8</span><div class="b"><div class="t">Il Ballo del Doge<span class="reelb">из ролика</span></div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Венеция, Италия</div><div class="d">6 февраля</div><p>Самый роскошный бал карнавала: ужин при свечах, шоу и атмосфера XVIII века. Пускают только в историческом костюме и маске.</p><div class="lk"><a href="https://ilballodeldoge.com" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c9" data-i="9" class="glass"><span class="num">9</span><div class="b"><div class="t">White Turf<span class="reelb">из ролика</span></div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Санкт-Мориц, Швейцария</div><div class="d">7, 14 и 21 февраля</div><p>Скачки на льду озера с 1907 года. Главное зрелище: скиджоринг: лыжник мчится за лошадью без всадника. Стоячие места от 29 CHF.</p><div class="lk"><a href="https://www.whiteturf.ch" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c10" data-i="10" class="glass"><span class="num">10</span><div class="b"><div class="t">Праздник лимонов</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Ментон, Франция</div><div class="d">13–28 февраля</div><p>Огромные скульптуры из лимонов и апельсинов в садах Бьове. Парады с платформами из фруктов по воскресеньям: 14, 21 и 28 февраля.</p><div class="lk"><a href="https://www.fete-du-citron.com" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li></ol></section>
+<section data-g="summer"><h2><span class="ms" aria-hidden="true">wb_sunny</span>Весна и лето</h2><div class="sub">фестивали, скачки и опера под небом</div><ol><li id="c11" data-i="11" class="glass"><span class="num">11</span><div class="b"><div class="t">Каннский кинофестиваль, 80-й</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Канны, Франция</div><div class="d">11–22 мая</div><p>Юбилейный фестиваль. В зал на показы попасть сложно, но Круазет и красная дорожка рядом, а по вечерам бесплатно показывают кино на пляже.</p><div class="lk"><a href="https://www.festival-cannes.com" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c12" data-i="12" class="glass"><span class="num">12</span><div class="b"><div class="t">Chelsea Flower Show</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Лондон, Великобритания</div><div class="d">18–22 мая</div><p>Главная цветочная выставка мира в саду Королевского госпиталя Челси. Билеты дешевле, если брать заранее.</p><div class="lk"><a href="https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c13" data-i="13" class="glass"><span class="num">13</span><div class="b"><div class="t">Гран-при Монако</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Монако</div><div class="d">3–6 июня</div><p>Формула-1 на улицах Монте-Карло. В 2027 году здесь впервые будет спринт, так что гонок две: 5 и 6 июня.</p><div class="lk"><a href="https://www.formula1.com/en/racing/2027/monaco.html" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c14" data-i="14" class="glass"><span class="num">14</span><div class="b"><div class="t">Royal Ascot</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Аскот, Великобритания</div><div class="d">15–19 июня</div><p>Скачки с королевской процессией в каретах и знаменитыми шляпками. Gold Cup и Ladies' Day в четверг 17 июня.</p><div class="lk"><a href="https://www.ascot.com/royal-ascot" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c15" data-i="15" class="glass"><span class="num">15</span><div class="b"><div class="t">Опера в Арене ди Верона</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Верона, Италия</div><div class="d">11 июня – 11 сентября</div><p>Опера под открытым небом в римском амфитеатре. Когда темнеет, зрители зажигают маленькие свечи.</p><div class="lk"><a href="https://www.arena.it" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c16" data-i="16" class="glass"><span class="num">16</span><div class="b"><div class="t">Палио</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Сиена, Италия</div><div class="d">2 июля и 16 августа</div><p>Скачки без седла вокруг Пьяцца-дель-Кампо, заезд длится около полутора минут. В центре площади стоять можно бесплатно.</p><div class="lk"><a href="https://www.comune.siena.it" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c17" data-i="17" class="glass"><span class="num">17</span><div class="b"><div class="t">Кубок Америки по парусу</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Неаполь, Италия</div><div class="d">с 10 июля</div><p>Старейший спортивный трофей мира впервые разыгрывают в Италии, в Неаполитанском заливе. Отборочный Louis Vuitton Cup стартует 22 мая.</p><div class="lk"><a href="https://www.americascup.com" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c18" data-i="18" class="glass"><span class="num">18</span><div class="b"><div class="t">Зальцбургский фестиваль</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Зальцбург, Австрия</div><div class="d">с 16 июля, около 6 недель<span class="tbc">ожидается</span></div><p>Опера, драма и концерты в городе Моцарта. На «Имярека» на Соборной площади приходят в вечерних нарядах.</p><div class="lk"><a href="https://www.salzburgerfestspiele.at" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c19" data-i="19" class="glass"><span class="num">19</span><div class="b"><div class="t">St. Moritz Gourmet Festival</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Санкт-Мориц, Швейцария</div><div class="d">24–29 августа</div><p>Звёздные шефы готовят в лучших отелях Санкт-Морица. Второй год фестиваль проходит летом.</p><div class="lk"><a href="https://www.stmoritz-gourmetfestival.ch" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li></ol></section>
+<section data-g="autumn"><h2><span class="ms" aria-hidden="true">eco</span>Осень</h2><div class="sub">кино, лодки и светский сезон</div><ol><li id="c20" data-i="20" class="glass"><span class="num">20</span><div class="b"><div class="t">Венецианский кинофестиваль</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Лидо, Венеция, Италия</div><div class="d">1–11 сентября</div><p>84-я Мостра: красная дорожка на Лидо, звёзды на катерах и самый красивый фестиваль сезона.</p><div class="lk"><a href="https://www.labiennale.org/en/cinema" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c21" data-i="21" class="glass"><span class="num">21</span><div class="b"><div class="t">Regata Storica</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Венеция, Италия</div><div class="d">первое воскресенье сентября<span class="tbc">ожидается</span></div><p>Шествие исторических лодок по Гранд-каналу и гонки гондольеров. Обычно это первое воскресенье сентября, в 2027 ожидается 5-е.</p><div class="lk"><a href="https://www.regatastoricavenezia.it/en" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c22" data-i="22" class="glass"><span class="num">22</span><div class="b"><div class="t">Monaco Yacht Show</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Монако</div><div class="d">22–25 сентября</div><p>Самые большие суперъяхты мира в порту Эркюль. Красиво даже просто пройтись вдоль набережной.</p><div class="lk"><a href="https://www.monacoyachtshow.com" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c23" data-i="23" class="glass"><span class="num">23</span><div class="b"><div class="t">Prix de l'Arc de Triomphe</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Париж, Франция</div><div class="d">первое воскресенье октября<span class="tbc">ожидается</span></div><p>Главные осенние скачки Европы на ипподроме Лоншан, шляпки и Париж. Обычно в первое воскресенье октября, в 2027 ожидается 3-е.</p><div class="lk"><a href="https://www.france-galop.com" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li><li id="c24" data-i="24" class="glass"><span class="num">24</span><div class="b"><div class="t">Le Bal des Débutantes</div><div class="m"><span class="ms" aria-hidden="true">location_on</span>Париж, Франция</div><div class="d">конец ноября<span class="tbc">ожидается</span></div><p>Бал дебютанток в платьях от кутюр, главное светское событие года. Попасть можно только по приглашению, но фото с бала ждут все.</p><div class="lk"><a href="https://www.lebal.paris" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">open_in_new</span>Официальный сайт</a></div></div></li></ol></section>
+  </div>
+</div>
+<footer class="glass">
+  <div>Даты сверены с официальными сайтами и календарями в декабре 2026. Где стоит «ожидается», организаторы ещё не объявили точный день. Перед поездкой проверьте на официальном сайте события.</div>
+  <div>Сохраняйте и подписывайтесь — <b>@anna.s.merci</b></div>
+</footer>
+</div>
+<script>
+const pins=[...document.querySelectorAll('.pin')],items=[...document.querySelectorAll('li[data-i]')],secs=[...document.querySelectorAll('section[data-g]')],chips=[...document.querySelectorAll('.chip')];
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function sel(i,scroll){pins.forEach(p=>p.classList.toggle('on',p.dataset.i==i));items.forEach(l=>l.classList.toggle('on',l.dataset.i==i));
+ if(scroll){const el=document.getElementById('c'+i);el&&el.scrollIntoView({behavior:calm?'auto':'smooth',block:'center'});}}
+function filter(g){chips.forEach(c=>c.setAttribute('aria-pressed',String(c.dataset.g===g)));
+ secs.forEach(s=>s.hidden=!(g==='all'||s.dataset.g===g));
+ pins.forEach(p=>p.classList.toggle('off',!(g==='all'||p.dataset.g===g)));}
+pins.forEach(p=>{p.addEventListener('click',()=>sel(p.dataset.i,true));p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();sel(p.dataset.i,true)}})});
+items.forEach(l=>l.addEventListener('mouseenter',()=>sel(l.dataset.i,false)));
+chips.forEach(c=>c.addEventListener('click',()=>filter(c.dataset.g)));
+</script>
+
+</body>
+</html>
